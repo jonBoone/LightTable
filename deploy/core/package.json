@@ -22,8 +22,8 @@
     "replace": "^1.2.1",
     "request": "^2.88.2",
     "shelljs": "^0.8.4",
-    "socket.io": "^4.0.1",
-    "tar": "^6.1.0",
+    "socket.io": "^4.8.4",
+    "tar": "^8.0.2",
     "yargs": "^16.2.0"
   },
   "forkedDependencies": {}
